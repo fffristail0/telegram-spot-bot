@@ -1,0 +1,24 @@
+{
+  "sessions": [
+    {
+      "id": "5465853514:5465853514",
+      "data": {
+        "awaitingSpot": false,
+        "awaitingLocation": false,
+        "newSpotName": null,
+        "newSpotId": null,
+        "awaitingPhoto": false
+      }
+    },
+    {
+      "id": "424733054:424733054",
+      "data": {
+        "awaitingSpot": false,
+        "awaitingLocation": false,
+        "newSpotName": null,
+        "newSpotId": null,
+        "awaitingPhoto": false
+      }
+    }
+  ]
+}
